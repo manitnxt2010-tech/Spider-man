@@ -1,0 +1,1 @@
+alert("GHAYAL HU ISILIYE GHTAK HU!")
